@@ -1,15 +1,14 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "date": "2026-12-29",
   "notes": [
-    "Termwick is now VtyTerm: same app, new name",
-    "Sessions, saved passwords, settings, licence and backup history carry over automatically"
+    "New: Help → Contact Support opens an email to support@vtyterm.com, with optional technical details you can review (never passwords or device addresses)"
   ],
   "download": "https://vtyterm.com",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/VtyTerm-updates/main/updates/VtyTerm-1.8.0-update.zip",
-    "sha256": "faa7ffea5f754534ff3dfba9548d499e4abac897f38a147c0355b7928ade55d5",
-    "size": 4819254
+    "url": "https://raw.githubusercontent.com/amangoel2293/VtyTerm-updates/main/updates/VtyTerm-1.8.1-update.zip",
+    "sha256": "5dc626cc1d23062c1ba89d03bf197a546f7d05cb64d741e6acc4e7f0d00dda42",
+    "size": 4821263
   }
 }
