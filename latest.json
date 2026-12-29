@@ -1,16 +1,15 @@
 {
-  "version": "1.7.0",
-  "date": "2026-12-22",
+  "version": "1.8.0",
+  "date": "2026-12-29",
   "notes": [
-    "Five new light themes, and an Automatic theme that follows Windows light/dark mode",
-    "Much faster scrolling on PCs without real graphics acceleration (Remote Desktop, VMs)",
-    "Default login: new sessions and quick connects can use a default credential"
+    "Termwick is now VtyTerm: same app, new name",
+    "Sessions, saved passwords, settings, licence and backup history carry over automatically"
   ],
   "download": "https://github.com/amangoel2293/Termwick-updates",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.7.0-update.zip",
-    "sha256": "0f0b9285fb069d1d63b97666390247f73a9a7879dd1ce804572347cd9321ed76",
-    "size": 4816509
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/VtyTerm-1.8.0-update.zip",
+    "sha256": "faa7ffea5f754534ff3dfba9548d499e4abac897f38a147c0355b7928ade55d5",
+    "size": 4819254
   }
 }
