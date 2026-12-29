@@ -1,3 +1,9 @@
-# relay-updates
+# VtyTerm updates and website
 
-Update feed for the Relay terminal app. `latest.json` holds the newest version number, its release notes and the download link. Relay reads it from Help → Check for updates. No source code lives here.
+Public home of [VtyTerm](https://vtyterm.com), the terminal built for network engineers (formerly Termwick).
+
+- `docs/`: the website at vtyterm.com (GitHub Pages).
+- `latest.json`: the update feed. VtyTerm reads it from Help → Check for updates.
+- `updates/`: in-app update packages.
+
+No source code lives here.

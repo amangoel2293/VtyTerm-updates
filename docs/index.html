@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VtyTerm: the terminal built for network engineers</title>
+<meta name="description" content="SSH, Telnet and serial terminal for Windows with config backups and bulk commands for Cisco, Huawei, Juniper, Palo Alto, FortiGate and Check Point built in. Free download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="mailto:hello@vtyterm.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="copy">
+    <h1>The terminal built for network engineers.</h1>
+    <p>SSH, Telnet and serial in one window. Config backups and bulk commands for your whole network, built in. No scripting needed.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/amangoel2293/Termwick-updates" id="download">Download for Windows</a>
+      <a class="btn ghost" href="#pricing">See pricing</a>
+    </div>
+    <div class="small">Free download · Windows 10 and 11 · 14-day Pro trial included</div>
+  </div>
+  <div class="term" role="img" aria-label="VtyTerm showing a Cisco router session">
+    <div class="bar"><span></span><span></span><span></span><b>R1-CORE</b>SW-ACCESS-02&nbsp;&nbsp;FW-EDGE</div>
+<pre>R1-CORE# show ip interface brief
+Interface     IP-Address    Status
+Gi0/0/0       10.0.0.1      <span class="ok">up</span>
+Gi0/0/1       10.0.1.1      <span class="ok">up</span>
+Gi0/0/2       unassigned    <span class="bad">down</span>
+R1-CORE# <span class="ok">█</span></pre>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Back up every device in one click.</h2>
+    <p class="lead">Pick a folder of sessions and press Run. VtyTerm detects the vendor, saves each configuration, ignores timestamps and other noise, and shows only what really changed.</p>
+    <div class="grid">
+      <div class="card"><div class="tag">backups</div><h3>Config backups</h3><p>Cisco IOS, NX-OS and ASA, Huawei, Juniper, Palo Alto, FortiGate, F5 and Check Point, saved per device with change detection.</p></div>
+      <div class="card"><div class="tag">bulk</div><h3>Bulk commands</h3><p>Run the same commands on many devices in parallel, with results per device and export to files.</p></div>
+      <div class="card"><div class="tag">ssh · telnet · com</div><h3>One window for every device</h3><p>Tabs, session folders, jump hosts, SFTP and SCP, serial consoles and a built-in TFTP server.</p></div>
+      <div class="card"><div class="tag">import</div><h3>Bring your Xshell sessions</h3><p>Import hundreds of sessions and their folders in one step.</p></div>
+      <div class="card"><div class="tag">vault</div><h3>Change your password once</h3><p>Encrypted saved logins and a default login for new sessions, ideal for TACACS or RADIUS accounts.</p></div>
+      <div class="card"><div class="tag">themes</div><h3>16 themes, light and dark</h3><p>Follows your Windows light/dark setting, with keyword highlighting and in-app updates.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Free to start. Pay once for Pro.</h2>
+    <p class="lead">Pro adds config backups and bulk commands. It's a one-time payment with a year of updates included, not a subscription. Prices are in US dollars; taxes may be added at checkout.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <ul><li>SSH, Telnet, serial and local shells</li><li>Session folders, vault, jump hosts</li><li>SFTP, SCP and TFTP</li><li>14-day Pro trial</li></ul>
+        <a class="btn ghost" href="https://github.com/amangoel2293/Termwick-updates">Download</a>
+      </div>
+      <div class="card featured">
+        <h3>Pro Personal</h3>
+        <div class="price">$29</div>
+        <ul><li>Everything in Free</li><li>Config backups and bulk commands</li><li>For individuals · 2 PCs</li><li>One year of updates</li></ul>
+        <a class="btn primary" href="#pricing" id="buyPersonal">Available at launch</a>
+      </div>
+      <div class="card">
+        <h3>Pro Business</h3>
+        <div class="price">$49<span style="font-size:18px;color:var(--faint);font-weight:400"> / seat</span></div>
+        <ul><li>Everything in Pro Personal</li><li>For companies and teams</li><li>1 PC per seat</li><li>One year of updates</li></ul>
+        <a class="btn ghost" href="#pricing" id="buyBusiness">Available at launch</a>
+      </div>
+    </div>
+    <p class="small">Payments are processed by Dodo Payments, our merchant of record. Your licence key arrives by email right after purchase. See the <a href="refund.html">refund policy</a>.</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Does Pro stop working after a year?</summary><p>No. Pro keeps working on the version you have, forever. The year covers new versions released during that time.</p></details>
+    <details><summary>How many computers can I use?</summary><p>Pro Personal works on 2 PCs, such as a work laptop and a home PC. Pro Business is 1 PC per seat. You can move a licence to a new PC from the Licence window ("Release this PC").</p></details>
+    <details><summary>Does it work offline?</summary><p>Yes. Activation needs internet once. After that VtyTerm works offline and checks the licence at least once every 45 days when online.</p></details>
+    <details><summary>Where are my passwords stored?</summary><p>On your PC only, encrypted with Windows' own data protection. Nothing is sent to us.</p></details>
+    <details><summary>Windows warns that the app is unrecognized.</summary><p>New apps show this warning until enough people have installed them. Click "More info" and then "Run anyway".</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>© 2026 VtyTerm · <a href="mailto:hello@vtyterm.com">hello@vtyterm.com</a></div>
+    <nav aria-label="Legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a></nav>
+  </div>
+</footer>
+</body>
+</html>
