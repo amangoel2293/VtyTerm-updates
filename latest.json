@@ -5,10 +5,10 @@
     "Termwick is now VtyTerm: same app, new name",
     "Sessions, saved passwords, settings, licence and backup history carry over automatically"
   ],
-  "download": "https://github.com/amangoel2293/Termwick-updates",
+  "download": "https://github.com/amangoel2293/VtyTerm-updates",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/VtyTerm-1.8.0-update.zip",
+    "url": "https://raw.githubusercontent.com/amangoel2293/VtyTerm-updates/main/updates/VtyTerm-1.8.0-update.zip",
     "sha256": "faa7ffea5f754534ff3dfba9548d499e4abac897f38a147c0355b7928ade55d5",
     "size": 4819254
   }
