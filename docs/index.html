@@ -14,7 +14,7 @@
   <div class="wrap nav">
     <a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a>
     <nav aria-label="Main">
-      <a href="#features">Features</a>
+      <a href="#features">Features</a><a href="#screenshots">Screenshots</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="support.html">Support</a>
@@ -59,6 +59,44 @@
     </div>
   </div>
 </section>
+
+<section id="screenshots">
+  <div class="wrap">
+    <h2>See it in action.</h2>
+    <p class="lead">Real screens from VtyTerm, connected to lab Cisco and Huawei devices.</p>
+    <div class="shots" role="tablist" aria-label="Screenshots">
+      <button role="tab" aria-selected="true" data-i="0">Terminal</button>
+      <button role="tab" aria-selected="false" data-i="1">Config backup</button>
+      <button role="tab" aria-selected="false" data-i="2">What changed</button>
+      <button role="tab" aria-selected="false" data-i="3">Bulk commands</button>
+      <button role="tab" aria-selected="false" data-i="4">Light theme</button>
+    </div>
+    <figure class="shot">
+      <a id="shotLink" href="img/terminal.webp" target="_blank" rel="noopener"><img id="shotImg" src="img/terminal.webp" width="1440" height="860" alt="VtyTerm terminal: session folders on the left, three device tabs, show ip interface brief on a Cisco router"></a>
+      <figcaption id="shotCap">Tabs and session folders, with interfaces, IP addresses and up/down states highlighted.</figcaption>
+    </figure>
+  </div>
+</section>
+<script>
+(function(){
+  var S=[
+    ['terminal','VtyTerm terminal: session folders on the left, three device tabs, show ip interface brief on a Cisco router','Tabs and session folders, with interfaces, IP addresses and up/down states highlighted.'],
+    ['backup','Config backup of six Cisco and Huawei devices: one changed, five unchanged','Back up a folder of devices at once. VtyTerm picks the right command for each vendor and only saves real changes.'],
+    ['diff','Side-by-side comparison of two backups of CORE-R1, with seven added lines highlighted','See exactly what changed between two backups of a device.'],
+    ['commands','Run commands on four routers, with the show ip ospf neighbor output of CORE-R1','Run the same commands on many devices in parallel and read each result.'],
+    ['light','VtyTerm with the light Paper theme, showing display interface brief on a Huawei ATN','16 themes, light and dark, following your Windows setting if you like.']];
+  var tabs=document.querySelectorAll('.shots button');
+  tabs.forEach(function(b){ b.addEventListener('click',function(){
+    var s=S[+b.dataset.i];
+    tabs.forEach(function(x){x.setAttribute('aria-selected', x===b?'true':'false');});
+    document.getElementById('shotImg').src='img/'+s[0]+'.webp';
+    document.getElementById('shotImg').alt=s[1];
+    document.getElementById('shotLink').href='img/'+s[0]+'.webp';
+    document.getElementById('shotCap').textContent=s[2];
+  });});
+  S.forEach(function(s){ var i=new Image(); i.src='img/'+s[0]+'.webp'; });
+})();
+</script>
 
 <section id="pricing">
   <div class="wrap">
