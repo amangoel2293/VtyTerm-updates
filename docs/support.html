@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · VtyTerm</title>
+<meta name="description" content="Help with VtyTerm: installing, connecting to devices, backups, licences and updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a><nav aria-label="Main"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="support.html">Support</a><a class="dl" href="download/VtyTerm-Setup-1.8.0.exe">Download</a></nav></div></header>
+<main class="wrap legal">
+<div class="eyebrow">SUPPORT</div>
+<h1>How can we help?</h1>
+<p class="updated">Most answers are below. If yours isn't, email us and we'll usually reply within one working day.</p>
+
+<div class="card" style="margin:8px 0 8px">
+  <h3 style="margin:0 0 8px">Contact support</h3>
+  <p style="margin:0 0 16px;color:var(--dim)">The quickest way is from inside VtyTerm: <b>Help → Contact Support</b>. It adds your VtyTerm and Windows version for us (never passwords, keys or device addresses), so we can help faster.</p>
+  <a class="btn primary" href="mailto:support@vtyterm.com?subject=VtyTerm%20support">Email support@vtyterm.com</a>
+</div>
+
+<h2>Installing</h2>
+<div class="faq">
+<details><summary>Windows says "Windows protected your PC"</summary><p>New apps show this until enough people have installed them. Click <b>More info</b>, then <b>Run anyway</b>.</p></details>
+<details><summary>"Smart App Control blocked an app" or my company blocks it</summary><p>Smart App Control and some company security policies only allow apps with a code-signing certificate. VtyTerm is not signed yet, so on those PCs it can't run for now. Signing is planned; email us if this affects you and we'll let you know when it's done.</p></details>
+<details><summary>I don't have administrator rights</summary><p>The current installer (1.8) installs for all users, so it needs administrator rights. The next version adds an <b>Only for me</b> option that installs into your own user folder without admin rights.</p></details>
+</div>
+
+<h2>Connecting to devices</h2>
+<div class="faq">
+<details><summary>"Timed out while waiting for handshake"</summary><p>The tab shows which step failed and a short connection trace under the error. Step <b>TCP</b>: a firewall, VPN or proxy is blocking VtyTerm (check whether your other SSH app uses a proxy). <b>SSH greeting</b> or <b>key exchange</b>: try turning on <b>Legacy algorithms</b> in the session's settings. <b>Login</b>: the device is slow to log in (for example TACACS); VtyTerm waits 45 seconds. Send us the trace if it still fails.</p></details>
+<details><summary>Login works in another app but not in VtyTerm</summary><p>Check the session's username and saved password, or clear the saved password so VtyTerm asks you. If the device shows an "Enter password:" style prompt, VtyTerm answers it like OpenSSH does. Email us the tab's error text and we'll look into it.</p></details>
+<details><summary>Moving sessions from Xshell</summary><p>Use <b>File → Import from Xshell…</b> and choose your Xshell export (.xts) or sessions folder. Folders come across too.</p></details>
+</div>
+
+<h2>Licence and purchase</h2>
+<div class="faq">
+<details><summary>Where is my licence key?</summary><p>It's in the email from Dodo Payments sent right after you paid. Check your spam folder. Still missing? Email us with the email address you used to buy.</p></details>
+<details><summary>"This key is already active on the maximum number of PCs"</summary><p>On a PC you no longer use, open <b>Help → Licence</b> and click <b>Release this PC</b>, then activate on the new one. If the old PC is gone, email us and we'll free the activation.</p></details>
+<details><summary>Moving to a new PC or reinstalling Windows</summary><p>Release the old PC first if you can (<b>Help → Licence → Release this PC</b>). Reinstalling Windows counts as a new PC.</p></details>
+<details><summary>Refunds</summary><p>Full refund within 14 days of purchase, no reason needed. See the <a href="refund.html">refund policy</a>.</p></details>
+</div>
+
+<h2>Updates</h2>
+<div class="faq">
+<details><summary>How do I update?</summary><p><b>Help → Check for Updates → Download &amp; install → Restart now</b>. Your sessions and settings are kept.</p></details>
+<details><summary>The update didn't install</summary><p>Close VtyTerm and try again. If it still fails, use <b>Help → Contact Support</b>: the technical details include the update log, or download the latest installer from the <a href="./">home page</a> and run it over your current version.</p></details>
+</div>
+</main>
+<footer><div class="wrap row"><div>© 2026 VtyTerm · <a href="mailto:support@vtyterm.com">support@vtyterm.com</a></div><nav aria-label="Legal"><a href="support.html">Support</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a></nav></div></footer>
+</body>
+</html>
