@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a><nav aria-label="Main"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="support.html">Support</a><a class="dl" href="download/VtyTerm-Setup-1.8.0.exe">Download</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a><nav aria-label="Main"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="support.html">Support</a><a class="dl" href="download/VtyTerm-Setup-1.9.0.exe">Download</a></nav></div></header>
 <main class="wrap legal">
 <div class="eyebrow">SUPPORT</div>
 <h1>How can we help?</h1>
@@ -26,7 +26,7 @@
 <div class="faq">
 <details><summary>Windows says "Windows protected your PC"</summary><p>New apps show this until enough people have installed them. Click <b>More info</b>, then <b>Run anyway</b>.</p></details>
 <details><summary>"Smart App Control blocked an app" or my company blocks it</summary><p>Smart App Control and some company security policies only allow apps with a code-signing certificate. VtyTerm is not signed yet, so on those PCs it can't run for now. Signing is planned; email us if this affects you and we'll let you know when it's done.</p></details>
-<details><summary>I don't have administrator rights</summary><p>The current installer (1.8) installs for all users, so it needs administrator rights. The next version adds an <b>Only for me</b> option that installs into your own user folder without admin rights.</p></details>
+<details><summary>I don't have administrator rights</summary><p>The current installer (1.9) installs for all users, so it needs administrator rights. The next version adds an <b>Only for me</b> option that installs into your own user folder without admin rights.</p></details>
 </div>
 
 <h2>Connecting to devices</h2>
@@ -34,6 +34,7 @@
 <details><summary>"Timed out while waiting for handshake"</summary><p>The tab shows which step failed and a short connection trace under the error. Step <b>TCP</b>: a firewall, VPN or proxy is blocking VtyTerm (check whether your other SSH app uses a proxy). <b>SSH greeting</b> or <b>key exchange</b>: try turning on <b>Legacy algorithms</b> in the session's settings. <b>Login</b>: the device is slow to log in (for example TACACS); VtyTerm waits 45 seconds. Send us the trace if it still fails.</p></details>
 <details><summary>Login works in another app but not in VtyTerm</summary><p>Check the session's username and saved password, or clear the saved password so VtyTerm asks you. If the device shows an "Enter password:" style prompt, VtyTerm answers it like OpenSSH does. Email us the tab's error text and we'll look into it.</p></details>
 <details><summary>Moving sessions from Xshell</summary><p>Use <b>File → Import from Xshell…</b> and choose your Xshell export (.xts) or sessions folder. Folders come across too.</p></details>
+<details><summary>Moving sessions from SecureCRT</summary><p>Use <b>File → Import from SecureCRT…</b>. VtyTerm finds SecureCRT's Sessions folder by itself, or you can choose an XML file made with SecureCRT's <b>Tools → Export Settings</b>. Folders and jump hosts come across too. Passwords don't, because SecureCRT encrypts them: VtyTerm asks once on first connect and can save them in its vault.</p></details>
 </div>
 
 <h2>Licence and purchase</h2>
