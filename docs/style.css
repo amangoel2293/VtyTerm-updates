@@ -69,3 +69,4 @@ footer a{color:var(--dim)}
 .shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(21,23,26,.35)}
 .shot figcaption{margin-top:12px;color:var(--dim);font-size:15px}
 @media (max-width:600px){.shots button{font-size:14px;padding:6px 11px}.nav nav{margin-left:0;width:100%}.hero{padding-top:40px}section{padding:48px 0}.hero p{font-size:18px}.run .row{grid-template-columns:78px minmax(0,1fr);font-size:14px}.run .row span:last-child{display:none}}
+code{font:0.92em "IBM Plex Mono",monospace;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1px 4px;word-break:break-all}
