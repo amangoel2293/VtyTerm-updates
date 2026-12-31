@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · VtyTerm</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/"><span class="logo" aria-hidden="true">&gt;_</span>VtyTerm</a><nav aria-label="Main"><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/support.html">Support</a><a class="dl" href="mailto:hello@vtyterm.com?subject=Tell%20me%20when%20VtyTerm%20launches">Coming soon</a></nav></div></header>
+<main class="wrap legal">
+  <div class="eyebrow" id="code">404</div>
+  <h1 id="title">This page isn't here.</h1>
+  <p class="lead" id="msg">The link may be old or mistyped.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:hello@vtyterm.com?subject=Tell%20me%20when%20VtyTerm%20launches" id="notify">Get notified at launch</a>
+    <a class="btn ghost" href="/">Go to the home page</a>
+  </div>
+</main>
+<script>
+  if (/^\/download\//i.test(location.pathname)) {
+    document.getElementById('code').textContent = 'Downloads';
+    document.getElementById('title').textContent = 'Downloads open at launch.';
+    document.getElementById('msg').textContent = "VtyTerm isn't available to download yet. Email us and we'll tell you the day it launches. Already have it installed? Keep using it: updates come through Help → Check for Updates.";
+  }
+</script>
+<footer><div class="wrap row"><div>© 2026 VtyTerm · <a href="mailto:support@vtyterm.com">support@vtyterm.com</a></div><nav aria-label="Legal"><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refunds</a></nav></div></footer>
+</body>
+</html>
